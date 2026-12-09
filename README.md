@@ -114,3 +114,11 @@ Configure these variables in `api/.env`:
 
 GitHub: https://github.com/Nishalini01
 
+
+
+
+## Screenshots
+
+### Homepage
+
+![Blog Application Homepage](docs/screenshots/homepage.png)
