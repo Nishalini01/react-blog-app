@@ -23,7 +23,11 @@ const Register = () => {
       await axios.post("/auth/register", inputs);
       navigate("/login");
     } catch (err) {
-      setError(err.response.data);
+      setError(
+  typeof err.response?.data === "string"
+    ? err.response.data
+    : JSON.stringify(err.response?.data || "Registration failed")
+);
     }
   };
 
