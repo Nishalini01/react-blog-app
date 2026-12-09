@@ -8,4 +8,8 @@ export const db = mysql.createConnection({
   user: process.env.DB_USER || "root",
   password: process.env.DB_PASSWORD || process.env.DB_KEY,
   database: process.env.DB_NAME || "blog",
+  ssl: {
+    minVersion: "TLSv1.2",
+  },
 });
+
